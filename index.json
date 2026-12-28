@@ -1,0 +1,49 @@
+{
+  "wave": 1,
+  "repositories": [
+    {
+      "name": "ui-spec-android-m3e",
+      "url": "https://github.com/skray9403/ui-spec-android-m3e",
+      "os": "Android (Jetpack Compose Material 3 1.5.0 / M3E)",
+      "categories": [
+        "onboarding",
+        "music-player",
+        "chat"
+      ],
+      "screen_count": 6
+    },
+    {
+      "name": "ui-spec-gnome-libadwaita",
+      "url": "https://github.com/skray9403/ui-spec-gnome-libadwaita",
+      "os": "Linux Desktop \u2014 GNOME (GTK 4 / Libadwaita 1.7\u20131.10)",
+      "categories": [
+        "onboarding",
+        "music-player",
+        "chat"
+      ],
+      "screen_count": 3
+    },
+    {
+      "name": "ui-spec-kde-kirigami",
+      "url": "https://github.com/skray9403/ui-spec-kde-kirigami",
+      "os": "Linux Desktop & Mobile \u2014 KDE Plasma (Qt 6 / Kirigami 6)",
+      "categories": [
+        "onboarding",
+        "music-player",
+        "chat"
+      ],
+      "screen_count": 3
+    },
+    {
+      "name": "ui-spec-apple-liquid-glass",
+      "url": "https://github.com/skray9403/ui-spec-apple-liquid-glass",
+      "os": "Apple Platforms \u2014 iOS 26/27, iPadOS, macOS 26/27 (SwiftUI Liquid Glass)",
+      "categories": [
+        "onboarding",
+        "music-player",
+        "chat"
+      ],
+      "screen_count": 3
+    }
+  ]
+}
